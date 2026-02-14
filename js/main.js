@@ -1,0 +1,1 @@
+﻿console.log("Website Điện Nước Minh Anh V2 Ready.");
